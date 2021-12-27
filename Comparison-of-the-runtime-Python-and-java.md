@@ -51,7 +51,7 @@ and we stoped it.
 
 
 
-### As we asked , we made a picture of T0 and A5 graphs. In T0 we always put a random location because' it does not have one.
+### As we asked , we made a picture of T0 and A5 graphs. In T0 we always put a random location because, it does not have one.
 
 <img src="https://user-images.githubusercontent.com/69717074/147482539-f8bc0183-e48a-4503-becf-97909f72e784.png" width="400">
 
