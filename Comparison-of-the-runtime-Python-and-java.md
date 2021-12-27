@@ -8,6 +8,8 @@ A5 - 47 vertices
 
 <img src="https://user-images.githubusercontent.com/69717074/147482295-08665700-4774-4cb3-845e-50f0c3917303.png" width="400">
 
+We had a problem with running tsp and center on 10000 and 100000 vertices, the code ran too much time
+and we stoped it.
 
 ### Tsp
 
